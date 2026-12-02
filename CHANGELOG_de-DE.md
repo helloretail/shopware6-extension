@@ -1,6 +1,9 @@
-# 5.3.13
+# 5.3.14
 * Registrierung des Scheduled-Task-Handlers korrigiert: `HelloRetailHandler` verarbeitet nur noch `HelloRetailTask` statt aller Scheduled Tasks (Shopware 6.6+ ignoriert `getHandledMessages()`) - Issue #53
 * `<keywords>` im Produktfeed verwendet jetzt die Suchbegriffe des Produkts (`customSearchKeywords`, übersetzt und vererbt) statt des generierten Suchindex - Issue #54. Feeds mit dem Standard-Template werden automatisch umgestellt; angepasste Produkt-Templates behalten ihre eigene Keywords-Zeile
+
+# 5.3.13
+* Twig-Block `hello_retail_tracking_init` um das Hello Retail Init-Skript hinzugefügt, damit ein Theme Optionen wie `trackingOptOut` an init übergeben kann
 
 # 5.3.12
 * Corrigeer de onjuiste parameter :id in ExportHandler.
