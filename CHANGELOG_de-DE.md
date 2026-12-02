@@ -1,4 +1,5 @@
 # 6.0.7
+* Integrierte Suche: Die Suchseite und ihre Filteranfrage teilen sich jetzt einen Hello Retail Suchaufruf statt bis zu vier (Filter werden mit den Produkten geliefert, identische Suchen werden 60 Sekunden zwischengespeichert, und der Aggregations-Fallback wiederholt den Aufruf nicht mehr)
 * Registrierung des Scheduled-Task-Handlers korrigiert: `HelloRetailHandler` verarbeitet nur noch `HelloRetailTask` statt aller Scheduled Tasks (Shopware 6.6+ ignoriert `getHandledMessages()`) - Issue #53
 * `<keywords>` im Produktfeed verwendet jetzt die Suchbegriffe des Produkts (`customSearchKeywords`, übersetzt und vererbt) statt des generierten Suchindex - Issue #54. Feeds mit dem Standard-Template werden automatisch umgestellt; angepasste Produkt-Templates behalten ihre eigene Keywords-Zeile
 
