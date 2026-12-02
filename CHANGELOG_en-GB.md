@@ -1,5 +1,7 @@
 # 6.0.7
 * Integrated search: the search page and its filter request now share one Hello Retail search call instead of up to four (filters are returned with the products, identical searches are cached for 60 seconds, and the aggregation fallback no longer repeats the call)
+* Fixed scheduled task handler registration: `HelloRetailHandler` now handles only `HelloRetailTask` instead of every scheduled task (Shopware 6.6+ ignores `getHandledMessages()`) - issue #53
+* Product feed `<keywords>` now uses the product's search keywords (`customSearchKeywords`, translated and inherited) instead of Shopware's generated search index - issue #54. Feeds using the default template switch automatically; customised product templates keep their own keywords line
 
 # 6.0.6
 * Added Twig block `hello_retail_tracking_init` around the Hello Retail init script, so a theme can pass options such as `trackingOptOut` to init
