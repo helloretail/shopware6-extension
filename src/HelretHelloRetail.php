@@ -108,8 +108,8 @@ class HelretHelloRetail extends Plugin
         if (version_compare($updateContext->getUpdatePluginVersion(), "4.4.1", ">=")) {
             $updates[] = $this->getUpdateTemplatesV441();
         }
-        if (version_compare($updateContext->getUpdatePluginVersion(), "5.3.13", ">=")) {
-            $updates[] = $this->getUpdateTemplatesV5313();
+        if (version_compare($updateContext->getUpdatePluginVersion(), "5.3.14", ">=")) {
+            $updates[] = $this->getUpdateTemplatesV5314();
         }
 
         $versionUpdate = $updates && $this->updateTemplates($updates, $updateContext->getContext());
@@ -422,12 +422,12 @@ class HelretHelloRetail extends Plugin
 
 
     /**
-     * Product body before 5.3.13, when <keywords> was filled from the search index (product.searchKeywords)
+     * Product body before 5.3.14, when <keywords> was filled from the search index (product.searchKeywords)
      * instead of the product's own search keywords (customSearchKeywords).
      *
      * @return array<string, array<string, string>>
      */
-    private function getUpdateTemplatesV5313(): array
+    private function getUpdateTemplatesV5314(): array
     {
         return [
             'product' => [
